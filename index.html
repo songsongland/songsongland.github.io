@@ -1,0 +1,158 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Song Wang 王淞 · Mathematics</title>
+  <meta name="description" content="Song Wang, PhD student in mathematics at The Chinese University of Hong Kong. Minimal surfaces and the Allen–Cahn equation. Preprints, teaching, and notes.">
+  <link rel="icon" type="image/jpeg" href="pg.jpg">
+  <style>
+    :root { --ink:#1a2637; --sub:#4c5969; --blue:#155887; --rule:#d5dee5; }
+    * { box-sizing:border-box }
+    html { background:white; color:var(--ink); font:100%/1.55 Georgia, "Times New Roman", serif; -webkit-text-size-adjust:100% }
+    body { max-width:53rem; margin:0 auto; padding:clamp(2rem, 5.5vw, 4.4rem) 0 2.5rem; width:calc(100% - clamp(2.5rem, 10vw, 7rem)); font-size:1.125rem }
+    h1,h2,h3,p,ul { margin:0 }
+    a { color:var(--blue); text-decoration:none }
+    a:hover { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.18em }
+    a:focus-visible { outline:2px solid var(--blue); outline-offset:4px }
+    ::selection { background:#d8e9f6; color:var(--ink) }
+    .intro { display:grid; grid-template-columns:1fr clamp(9rem,20vw,11.5rem); column-gap:clamp(1.5rem,4vw,3rem); align-items:center }
+    .photo { grid-area:1/2/3/3; display:block; width:100%; height:auto; border-radius:6%; align-self:start; margin-top:.4rem }
+    h1 { font-size:clamp(2.65rem,5.5vw,3.5rem); font-weight:normal; letter-spacing:-.038em; line-height:1.1 }
+    .cn { font:normal .53em/1 "Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; letter-spacing:.06em; margin-left:.36em; white-space:nowrap; vertical-align:.1em }
+    .intro p { margin-top:.9rem; text-wrap:pretty }
+    .intro .research { grid-column:1/-1; margin-top:1.05rem }
+    .contact { grid-column:1/-1; margin-top:.95rem; font-size:1.06rem; overflow-wrap:anywhere }
+    section { margin-top:2.1rem; scroll-margin-top:2rem }
+    h2 { display:flex; align-items:center; gap:1rem; margin-bottom:.95rem; font-size:1.73rem; letter-spacing:-.025em; line-height:1.22; font-weight:normal }
+    h2:after { content:""; height:1px; background:var(--rule); flex:1; margin-top:.2em }
+    h3 { font-size:1.19rem; line-height:1.35; font-weight:normal; letter-spacing:-.007em; text-wrap:pretty }
+    .papers article+article { margin-top:1rem }
+    .byline { margin-top:.1rem; font-size:1.055rem; color:var(--sub); line-height:1.45 }
+    .role { font-size:1.05rem; letter-spacing:normal; margin-left:-.45rem; color:var(--sub) }
+    .courses { list-style:none; padding:0 }
+    .courses li { display:grid; grid-template-columns:minmax(0,1fr) max-content; align-items:baseline; gap:1rem }
+    .courses li+li { margin-top:.38rem }
+    .term { font-size:1.02rem; text-align:right; color:var(--sub); font-variant-numeric:tabular-nums }
+    .note .file { font-size:1rem }
+    .note { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:baseline }
+    .note+.note { margin-top:.8rem }
+    .note h3 { overflow-wrap:anywhere }
+    .epigraph { margin-top:3rem; text-align:center; color:#596776; font-size:.925rem; line-height:1.6; break-inside:avoid; text-wrap:balance }
+    .epigraph q { font-style:italic; quotes:"“" "”" "‘" "’" }
+    .epigraph .credit { display:block; margin-top:.18rem; font-size:.95em }
+    @media (max-width:28rem) {
+      .epigraph { margin-top:2.4rem }
+    }
+    @media (max-width:44rem) {
+      body { font-size:1.075rem }
+      .intro { grid-template-columns:1fr 6.3rem; gap:0 1.1rem }
+      .photo { grid-area:1/2/2/3; margin-top:0 }
+      .intro p { grid-column:1/-1; margin-top:.88rem }
+      .contact { margin-top:.9rem; font-size:1rem }
+      h1 { font-size:clamp(2.15rem,7vw,2.9rem) }
+      h2 { font-size:1.6rem; gap:.8rem }
+      h3 { font-size:1.145rem }
+      section { margin-top:1.85rem }
+      .byline,.role,.term { font-size:1rem }
+      .courses li { grid-template-columns:1fr; gap:0 }
+      .courses li+li { margin-top:.72rem }
+      .term { text-align:left }
+    }
+    @media (max-width:32rem) {
+      h2 { flex-wrap:wrap; row-gap:.1rem }
+      .cn { display:block; line-height:1.35; margin:.25rem 0 0; font-size:.62em }
+      .intro { grid-template-columns:1fr 5.9rem; gap:0 .5rem }
+    }
+    @media (max-width:23rem) {
+      .intro { grid-template-columns:1fr 4.6rem }
+      .intro h1 { font-size:1.8rem }
+    }
+    @media print {
+      body { width:100%; padding:0; font-size:11pt }
+      section { margin-top:1rem }
+      article,li { break-inside:avoid }
+      h2 { break-after:avoid }
+    }
+  </style>
+</head>
+<body>
+  <header class="intro">
+    <h1>Song Wang <span class="cn" lang="zh-Hans">王淞</span></h1>
+    <img class="photo" src="song-wang.jpg" width="1254" height="1254" alt="Song Wang">
+    <p>I am a PhD student in mathematics at The Chinese University of Hong Kong, advised by <a href="https://www.math.cuhk.edu.hk/~wei/">Juncheng Wei</a> and <a href="https://sites.google.com/view/martinli/home">Martin Man-chun Li</a>. I received my master’s degree from Peking University under the supervision of <a href="https://tian.bicmr.pku.edu.cn/">Gang Tian</a> and my bachelor’s degree from Hunan University, where my advisor was <a href="https://grzy.hnu.edu.cn/site/index/liyan4">Yan Li</a>.</p>
+    <p class="research">My current research focuses on minimal surfaces, the Allen–Cahn equation, and their geometric and analytic connections. I am also interested in problems in higher codimension, min–max theory, and geometric flows.</p>
+    <div class="contact"><a href="mailto:songw@link.cuhk.edu.hk">songw@link.cuhk.edu.hk</a></div>
+  </header>
+  <main>
+    <section class="papers" id="preprints">
+      <h2>Preprints</h2>
+      <article>
+        <h3><a href="https://arxiv.org/abs/2612.35068">On nonnegative solutions of semilinear elliptic equations in half spaces</a></h3>
+        <p class="byline">With <a href="https://zhenye03.github.io/">Zhenye Qian</a> and Juncheng Wei</p>
+      </article>
+      <article>
+        <h3><a href="https://arxiv.org/abs/2612.34675">Entire anisotropic minimal graphs over Lawson cones</a></h3>
+        <p class="byline">With <a href="https://zhenye03.github.io/">Zhenye Qian</a> and Juncheng Wei</p>
+      </article>
+      <article>
+        <h3><a href="https://arxiv.org/abs/2612.07059">Nondegeneracy of the degree-two magnetic Ginzburg–Landau vortex</a></h3>
+        <p class="byline">With Juncheng Wei and <a href="https://sites.google.com/view/yezikai/">Zikai Ye</a></p>
+      </article>
+      <article>
+        <h3><a href="https://arxiv.org/abs/2608.30904">Entire monotone solutions of the anisotropic Allen–Cahn equation in dimension 5</a></h3>
+        <p class="byline">With Haowen Lu, Juncheng Wei and Yuanze Wu</p>
+      </article>
+    </section>
+    <section id="teaching">
+      <h2>Teaching <span class="role" title="Teaching assistant">(TA)</span></h2>
+      <ul class="courses">
+        <li>
+          <a href="https://sites.google.com/site/jieminmath/teaching_1">IMSC3250 · Geometry I</a>
+          <span class="term">CUHK · Fall 2026</span>
+        </li>
+        <li>
+          <a href="https://www.math.cuhk.edu.hk/course/2627/math2010a">MATH2010A · Advanced Calculus I</a>
+          <span class="term">CUHK · Fall 2026</span>
+        </li>
+        <li>
+          <a href="https://www.math.cuhk.edu.hk/course/2526/math2060b">MATH2060B · Mathematical Analysis II</a>
+          <span class="term">CUHK · Spring 2026</span>
+        </li>
+        <li>
+          <a href="https://www.math.cuhk.edu.hk/course/2526/math2028">MATH2028 · Honours Advanced Calculus II</a>
+          <span class="term">CUHK · Fall 2025</span>
+        </li>
+        <li>
+          <span>Linear Algebra A</span>
+          <span class="term">Peking University · 2022–2024</span>
+        </li>
+      </ul>
+    </section>
+    <section id="notes">
+      <h2>Notes</h2>
+      {% assign pdf_notes = site.static_files | sort: "path" %}
+      {% for file in pdf_notes %}
+        {% assign folder = file.path | split: "/" %}
+        {% assign ext = file.extname | downcase %}
+        {% if folder[1] == "notes" and folder.size == 3 and ext == ".pdf" %}
+          {% assign pdf_name = file.name | url_encode | replace: "+", "%20" %}
+          {% assign display_title = file.basename | replace: "_", " " | escape %}
+          <article class="note">
+            <h3><a href="{{ site.github.repository_url | escape }}/blob/main/notes/{{ pdf_name }}">{{ display_title }}</a></h3>
+            <a class="file" href="notes/{{ pdf_name }}" aria-label="PDF of {{ display_title }}">PDF</a>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </section>
+  </main>
+  <footer class="epigraph">
+    <p><q>I leave to the various futures (not to all) my garden of forking paths.</q>
+      <span class="credit" title="The Garden of Forking Paths · Translated by Donald A. Yates">— Jorge Luis Borges</span>
+    </p>
+  </footer>
+</body>
+</html>

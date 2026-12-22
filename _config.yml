@@ -1,0 +1,6 @@
+title: Song Wang
+plugins:
+  - jekyll-github-metadata
+exclude:
+  - README.md
+  - notes/README.md
