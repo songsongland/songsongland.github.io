@@ -45,6 +45,10 @@ layout: null
     .epigraph { margin-top:3rem; text-align:center; color:#596776; font-size:.925rem; line-height:1.6; break-inside:avoid; text-wrap:balance }
     .epigraph q { font-style:italic; quotes:"“" "”" "‘" "’" }
     .epigraph .credit { display:block; margin-top:.18rem; font-size:.95em }
+    .portal { display:inline-grid; place-items:center; margin-top:.8rem; width:44px; height:44px; border-radius:50%; opacity:.84 }
+    .portal:hover,.portal:focus-visible { opacity:1 }
+    .portal img { width:2rem; height:2rem; border-radius:50%; object-fit:cover }
+    @media print { .portal { display:none } }
     @media (max-width:28rem) {
       .epigraph { margin-top:2.4rem }
     }
@@ -154,6 +158,7 @@ layout: null
     <p><q>I leave to the various futures (not to all) my garden of forking paths.</q>
       <span class="credit" title="The Garden of Forking Paths · Translated by Donald A. Yates">— Jorge Luis Borges</span>
     </p>
+    <a class="portal" href="elsewhere.html" title="Elsewhere" aria-label="Elsewhere — travels, food and films"><img src="pg.jpg" alt="" width="32" height="32"></a>
   </footer>
 </body>
 </html>
