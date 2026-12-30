@@ -54,13 +54,8 @@ h2 i{font-weight:400}
 .borders{fill:none;stroke:#eff2e3;stroke-width:1.1;opacity:.95}
 .labels{text-anchor:middle;font:540 14.5px var(--sans);letter-spacing:2.4px;fill:#476650;stroke:#bed1bb;stroke-width:2.5;paint-order:stroke;stroke-linejoin:round}
 .pin{position:absolute;left:81.5%;top:39.33%;transform:translate(-50%,-50%);display:grid;place-items:center;min-width:44px;min-height:44px;touch-action:manipulation;z-index:1;cursor:zoom-in;border-radius:50%}
-.dot{height:15px;width:15px;background:#c7492c;border:2px solid #fff9e9;border-radius:50%;box-shadow:0 0 0 6px #bc462b31,0 1px 3px #57231055}
-.pin-label{position:absolute;top:50%;left:calc(50% + 14px);font:650 .8rem/1 var(--sans);color:#982f1e;background:#fffaf0;box-shadow:0 1px 4px #38473729;padding:6px 9px;border-radius:3px;transform:translateY(-50%);white-space:nowrap}
-.left-label .pin-label{left:auto;right:calc(50% + 14px)}
-.pin.pet .pin-label{top:calc(100% + 5px);left:50%;right:auto;transform:translate(-50%,0);color:var(--ink)}
 .avatar{width:56px;height:56px;border-radius:50%;border:3px solid #fffef4;box-shadow:0 2px 8px #2c3b375e;overflow:hidden;display:block;background-color:white}
 .avatar img{width:155%;height:auto;margin-left:-51%;margin-top:-12%}
-.pin:hover .pin-label,.pin:focus-visible .pin-label{background:var(--ink);color:white}
 .north{width:clamp(32px,4vw,51px);position:absolute;top:3.2%;left:2.4%;color:#486a60;pointer-events:none}
 .zoom{position:absolute;bottom:15px;left:15px;display:flex;border:1px solid #b3c4b8;background:#fdfbf5f2;border-radius:5px;box-shadow:0 1px 2px #5568570d}
 .zoom button,.pager button,.close{display:grid;place-items:center;width:34px;height:34px}
@@ -119,14 +114,14 @@ dialog::backdrop{background:#11261fee}
   #elsewhere{width:91%}.spread{grid-template-columns:64% 34.5%}.map{aspect-ratio:1.95}.print{padding:10px 10px 0}.print-foot{padding-left:2px}.shelf{column-gap:2.6%}.item p{font-size:1rem}.item{grid-template-columns:36% 1fr}.genre{margin:4px 0 10px}.scale{bottom:11px;right:10px;font-size:.6rem}.zoom{bottom:10px;left:10px}
 }
 @media(max-width:880px){
-  .item{display:block}.poster{width:78%;max-width:169px}.genre{margin:17px 0 9px}.item h3{font-size:1.38rem}.shelf{column-gap:4%}.pager button{width:29px}.print-foot{padding-left:0}#signature span{font-size:.78rem;margin-left:0}.pin-label{font-size:.73rem;padding:5px 6px}.motto{font-size:1.08rem}.scale{display:none}.avatar{width:48px;height:48px}.zoom button{width:32px;height:32px}
+  .item{display:block}.poster{width:78%;max-width:169px}.genre{margin:17px 0 9px}.item h3{font-size:1.38rem}.shelf{column-gap:4%}.pager button{width:29px}.print-foot{padding-left:0}#signature span{font-size:.78rem;margin-left:0}.motto{font-size:1.08rem}.scale{display:none}.avatar{width:48px;height:48px}.zoom button{width:32px;height:32px}
 }
 @media(max-width:730px){
   #elsewhere{width:89%;padding-top:23px}.mast{padding-bottom:17px}.penguin{width:36px;margin-right:10px}.flight{width:78px;margin-left:10px}.owner{font-size:.85rem;gap:3px}#places{margin-top:24px}
-  .spread{grid-template-columns:1fr;row-gap:22px;margin-top:16px}.map{aspect-ratio:1.9}.desk{width:min(72%,342px);margin:auto}.print{transform:rotate(1.4deg)}.print-foot{min-height:53px;padding-left:5px}.modes button{font-size:.8rem;padding:8px 11px;gap:5px}.labels{font-size:17px}.shelf{grid-template-columns:1fr;gap:23px}.item{display:grid;grid-template-columns:min(32%,119px) auto;gap:5.5%}.poster{width:100%}.genre{margin:8px 0 10px}.item p{font-size:1.09rem;max-width:26ch}.home-link{margin-top:24px}#screen{margin-top:34px;padding-top:24px}.filters{gap:17px;font-size:.85rem}.pager button{width:34px}.pin-label{font-size:.72rem}.print.pet{width:87%}
+  .spread{grid-template-columns:1fr;row-gap:22px;margin-top:16px}.map{aspect-ratio:1.9}.desk{width:min(72%,342px);margin:auto}.print{transform:rotate(1.4deg)}.print-foot{min-height:53px;padding-left:5px}.modes button{font-size:.8rem;padding:8px 11px;gap:5px}.labels{font-size:17px}.shelf{grid-template-columns:1fr;gap:23px}.item{display:grid;grid-template-columns:min(32%,119px) auto;gap:5.5%}.poster{width:100%}.genre{margin:8px 0 10px}.item p{font-size:1.09rem;max-width:26ch}.home-link{margin-top:24px}#screen{margin-top:34px;padding-top:24px}.filters{gap:17px;font-size:.85rem}.pager button{width:34px}.print.pet{width:87%}
 }
 @media(max-width:560px){
-  #elsewhere{width:90%}.flight{display:none}.section-head{flex-direction:column;align-items:start;gap:12px}.motto{margin-top:5px}.modes button{padding:8px 14px}.map{aspect-ratio:1.68}.spread{row-gap:23px}.north{width:26px;left:2%;top:3%}.zoom{left:6px;bottom:6px}.zoom button{width:30px;height:30px}.zoom .icon{height:15px;width:15px}.avatar{width:42px;height:42px}.dot{width:13px;height:13px}.labels{font-size:19px;letter-spacing:1.4px}.desk{width:90%;max-width:330px}.shelf{margin-top:18px}.filters{gap:24px}#screen .section-head{gap:6px}.item h3{font-size:1.43rem}.print::before{height:21px}.pager{gap:4px}.detail-foot{padding:3px 0}.viewer-inner{padding:8px 8px 0}.close{width:32px;height:32px;right:14px;top:14px}
+  #elsewhere{width:90%}.flight{display:none}.section-head{flex-direction:column;align-items:start;gap:12px}.motto{margin-top:5px}.modes button{padding:8px 14px}.map{aspect-ratio:1.68}.spread{row-gap:23px}.north{width:26px;left:2%;top:3%}.zoom{left:6px;bottom:6px}.zoom button{width:30px;height:30px}.zoom .icon{height:15px;width:15px}.avatar{width:42px;height:42px}.labels{font-size:19px;letter-spacing:1.4px}.desk{width:90%;max-width:330px}.shelf{margin-top:18px}.filters{gap:24px}#screen .section-head{gap:6px}.item h3{font-size:1.43rem}.print::before{height:21px}.pager{gap:4px}.detail-foot{padding:3px 0}.viewer-inner{padding:8px 8px 0}.close{width:32px;height:32px;right:14px;top:14px}
 }
 @media(max-width:370px){.owner{font-size:.78rem}.penguin{width:30px;margin-right:7px}h1{font-size:2.45rem}.filters{gap:18px}.desk{width:98%}.item p{font-size:1rem}.pager{gap:0}.item h3{font-size:1.25rem}}
 .avatar img{margin-top:-35%}
@@ -153,25 +148,22 @@ dialog::backdrop{background:#11261fee}
  .print.pet{width:94%}
 }
 
-/* Separate the map's exact coordinates from the clickable labels. */
+/* The map stays clear. City names remain available below it at every zoom. */
 .atlas{min-width:0}
-.marker,.leader,.point,.place-name{position:absolute}
-.marker{width:0;height:0;color:#345d4d}
-.marker.active{color:var(--red);z-index:1}
-.point,.place-name{transform:translate(-50%,-50%)}
-.point{width:8px;height:8px;background:currentColor;border:1.4px solid #fffaf0;border-radius:100%;pointer-events:none}
-.active .point{width:11px;height:11px;background:#bc432b;box-shadow:0 0 0 4px #c7492c26}
-.leader{height:1px;background:currentColor;opacity:.8;transform-origin:left center;pointer-events:none}
-.place-name{font:580 .77rem/1 var(--sans);white-space:nowrap;padding:7px 9px;background:#fffdf3f5;box-shadow:0 1px 4px #38473729;border-radius:4px}
-.place-name::before{content:"";position:absolute;inset:-6px -3px}
-.active .place-name{color:white;background:var(--red);cursor:zoom-in}
-.place-name:is(:hover,:focus-visible){background:var(--ink);color:white}
-.cities{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,22px);padding-top:6px}
+.world path{vector-effect:non-scaling-stroke}
+.destination{width:44px;height:44px;cursor:pointer;z-index:auto}
+.destination .point{display:grid;place-items:center;min-width:12px;height:12px;background:#345d4d;border:2px solid #fffdf5;border-radius:50%;box-shadow:0 1px 4px #2637294d;color:white;font:650 .76rem/1 var(--sans);pointer-events:none}
+.destination.active,.destination.cluster{cursor:zoom-in}
+.destination.active .point{background:#b64229;box-shadow:0 0 0 4px #bc462b26,0 1px 4px #2637294d}
+.destination.cluster .point{min-width:23px;height:23px;padding-inline:4px;border-radius:20px}
+.destination:is(:hover,:focus-visible) .point{box-shadow:0 0 0 5px #fffdf583,0 1px 4px #26372977}
+.zoom{z-index:2}
+.cities{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(8px,2vw,22px);padding-top:6px}
 .cities button{font:500 .88rem/1.2 var(--sans);color:#4a6257;min-height:40px;padding:4px 6px}
 .cities button::before{display:inline-block;content:"";border:1px solid;border-radius:50%;width:6px;height:6px;vertical-align:2px;margin-right:7px}
 .cities button[aria-pressed=true]{color:var(--red);font-weight:650}
 .cities button[aria-pressed=true]::before{background:currentColor}
-.cities button:hover{text-decoration:underline;text-underline-offset:4px}
+.cities button:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
 .desk{margin-bottom:38px}
 #screen{margin-top:21px}
 .photo:not(.dog) img{width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
@@ -193,7 +185,6 @@ dialog::backdrop{background:#11261fee}
  #screen{margin-top:34px}
 }
 @media(max-width:560px){
- .place-name{font-size:.69rem;padding:6px}
  .cities{gap:clamp(3px,2.5vw,14px)}
  .cities button{font-size:.8rem;padding-inline:2px}
  .cities button::before{margin-right:5px;height:5px;width:5px;vertical-align:1px}
@@ -254,14 +245,14 @@ dialog::backdrop{background:#11261fee}
   <div class="spread">
     <div class="atlas">
     <div class="map" aria-label="World map" role="group">
-      <div class="viewport" tabindex="0" aria-label="Drag to pan. Use plus and minus to zoom, arrow keys to pan, or Home to reset.">
+      <div class="viewport" tabindex="0" aria-label="Select a numbered pin to zoom in or choose a city below. Drag to pan. Use plus and minus to zoom, arrow keys to pan, or Home to reset.">
         <svg class="world" viewBox="0 0 1200 590" width="1200" height="590" aria-hidden="true" preserveAspectRatio="none">
           <defs><linearGradient id="terrain" x2=".2" y2="1"><stop stop-color="#b4c7ae"/><stop offset="1" stop-color="#90b59f"/></linearGradient></defs>
           <g class="pan"></g>
         </svg>
         <div class="markers"></div>
         <button class="pin pet" hidden aria-label="Open Arcanine in Fuzhou">
-          <span class="avatar"></span><span class="pin-label">Fuzhou</span>
+          <span class="avatar"></span>
         </button>
       </div>
       <svg viewBox="0 0 68 82" class="north" aria-hidden="true">
@@ -360,11 +351,11 @@ for(const cover of all('[data-cover]'))cover.src=photos[cover.dataset.cover];
 // A photo can be an embedded media key or a relative file path.
 const places=[
  {id:'fuzhou',en:'Fuzhou',zh:'福州',position:[977.96,232.07],coords:'26.07° N   119.30° E',
-  offset:[46,-12],cards:[['fuzhou-full'],['fuzhou-clay']]},
+  cards:[['fuzhou-full'],['fuzhou-clay']]},
  {id:'qingyuan',en:'Qingyuan',zh:'清远',position:[960.30,241.18],coords:'23.68° N   113.06° E',
-  offset:[-54,-28],cards:[['qingyuan']]},
+  cards:[['qingyuan']]},
  {id:'zengcheng',en:'Zengcheng',zh:'增城',position:[963.04,242.78],coords:'23.26° N   113.81° E',
-  offset:[-54,26],cards:[[3,1,4,2],[5,6,7,8],[9,10,11,12]].map(group=>group.map(n=>'zengcheng-'+String(n).padStart(2,'0')))}
+  cards:[[3,1,4,2],[5,6,7,8],[9,10,11,12]].map(group=>group.map(n=>'zengcheng-'+String(n).padStart(2,'0')))}
 ];
 const descriptions={
  'fuzhou-full':'A clay pot of golden seafood congee with crab in Fuzhou',
@@ -456,65 +447,99 @@ for(const target of [shot,art]){
  },{passive:true});
  listen(target,'click',e=>{if(ignoreClick){ignoreClick=false;e.preventDefault();e.stopImmediatePropagation()}},true);
 }
-// Label offsets keep the three nearby destinations independently tappable.
+// Keep destination names in the city row. Group points by their distance
+// on this screen, so each visible pin retains a 44 px touch target.
+const maxZoom=80;
+const diameter=44;
 function choose(c){
  selected=c;photo=0;
- if(scale>1){x=600-c.position[0]*scale;y=295-c.position[1]*scale}
+ if(!c.group){
+  x=600-c.position[0]*scale;
+  y=295-c.position[1]*scale;
+ }
  history.replaceState(null,'','#'+c.id);
  refresh();
 }
+function expand(group){
+ const xs=group.map(c=>c.position[0]),ys=group.map(c=>c.position[1]);
+ const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+ // Leave room for the controls along the lower edge.
+ const fit=Math.min(1200*.74/(right-left),590*.55/(bottom-top));
+ scale=Math.min(maxZoom,Math.max(scale*1.5,fit));
+ x=600-(left+right)*scale/2;
+ y=590*.40-(top+bottom)*scale/2;
+ draw();
+}
 for(const c of places){
- const tab=document.createElement('button'), label=document.createElement('button');
- const marker=document.createElement('span');
- marker.className='marker';
- marker.innerHTML='<span class="leader"></span><span class="point"></span>';
- label.className='place-name';
- label.textContent=tab.textContent=c.en;
- marker.append(label);markers.append(marker);cityRow.append(tab);
- c.tab=tab;c.label=label;c.marker=marker;c.line=one('.leader',marker);
+ const tab=document.createElement('button'),pin=document.createElement('button');
+ tab.textContent=c.en;
+ pin.className='pin destination';
+ const point=document.createElement('span');
+ point.className='point';
+ pin.append(point);markers.append(pin);cityRow.append(tab);
+ c.tab=tab;c.pin=pin;c.point=point;
  listen(tab,'click',()=>choose(c));
- listen(label,'click',()=>selected===c?openViewer():choose(c));
+ listen(pin,'click',()=>{
+  if(c.group.length>1)expand(c.group);
+  else if(c===selected)openViewer();
+  else choose(c);
+ });
 }
 function refresh(){
  state('.cities button',selected.tab);
- state('.place-name',selected.label);
- for(const c of places){
-  c.marker.classList.toggle('active',c===selected);
-  c.label.setAttribute('aria-label',(c===selected?'Open ':'Show ')+c.en+' photos');
- }
  markers.hidden=pokemon;
  cityRow.style.visibility=pokemon?'hidden':'visible';
  print.classList.toggle('pet',pokemon);
  renderPhoto();draw();
 }
+function putPin(pin,u,v){
+ pin.style.left=u+'px';
+ pin.style.top=v+'px';
+ pin.hidden=false;
+}
+function drawDestinations(w,h){
+ const groups=[];
+ const focused=places.find(c=>c.pin===document.activeElement);
+ for(const c of places){
+  c.group=null;
+  c.u=(c.position[0]*scale+x)*w/1200;
+  c.v=(c.position[1]*scale+y)*h/590;
+  if(c.u<0||c.v<0||c.u>w||c.v>h)continue;
+  const near=groups.find(g=>g.some(d=>Math.hypot(d.u-c.u,d.v-c.v)<diameter));
+  if(near)near.push(c);else groups.push([c]);
+ }
+ for(const group of groups){
+  const first=group[0],pin=first.pin,cluster=group.length>1;
+  for(const c of group)c.group=group;
+  const mean=key=>group.reduce((sum,c)=>sum+c[key],0)/group.length;
+  putPin(pin,mean('u'),mean('v'));
+  pin.classList.toggle('active',group.includes(selected));
+  pin.classList.toggle('cluster',cluster);
+  const count=cluster?String(group.length):'';
+  if(first.point.textContent!==count)first.point.textContent=count;
+  pin.setAttribute('aria-label',cluster
+    ?'Zoom in on '+group.map(c=>c.en).join(', ')
+    :(first===selected?'Open ':'Show ')+first.en+' photos');
+ }
+ for(const c of places)c.pin.hidden=!c.group||c.group[0]!==c;
+ if(focused&&focused.pin.hidden)(focused.group?focused.group[0].pin:world).focus({preventScroll:true});
+}
 function draw(){
  x=limit(x,1200*(1-scale),0);y=limit(y,590*(1-scale),0);
  pan.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')');
  const w=world.clientWidth,h=world.clientHeight;
- for(const c of places){
-  const u=(c.position[0]*scale+x)*w/1200, v=(c.position[1]*scale+y)*h/590;
-  const el=pokemon?petPin:c.marker;
-  el.hidden=u<0||v<0||u>w||v>h;
-  if(!el.hidden){
-   el.style.left=u+'px';el.style.top=v+'px';
-   if(!pokemon){
-    const r=c.label.offsetWidth/2+4;
-    const dx=limit(u+c.offset[0],r,w-r)-u;
-    const dy=limit(v+c.offset[1],17,h-17)-v;
-    c.label.style.left=dx+'px';c.label.style.top=dy+'px';
-    c.line.style.width=Math.hypot(dx,dy)+'px';
-    c.line.style.transform='rotate('+Math.atan2(dy,dx)+'rad)';
-   }
-  }
-  if(pokemon)break;
- }
- if(!pokemon)petPin.hidden=true;
+ petPin.hidden=true;
+ if(pokemon){
+  const [px,py]=place().position;
+  const u=(px*scale+x)*w/1200,v=(py*scale+y)*h/590;
+  if(u>=0&&v>=0&&u<=w&&v<=h)putPin(petPin,u,v);
+ }else drawDestinations(w,h);
  one('.labels').style.opacity=String(limit(2.65-1.4*scale,0,1));
- plus.disabled=scale>=16;minus.disabled=scale<=1;
+ plus.disabled=scale>=maxZoom;minus.disabled=scale<=1;
 }
 function zoom(factor,cx,cy){
- const nextScale=limit(scale*factor,1,16);
- const c=place(),hidden=pokemon?petPin.hidden:c.marker.hidden;
+ const nextScale=limit(scale*factor,1,maxZoom);
+ const c=place(),hidden=pokemon?petPin.hidden:!c.group;
  const nx=cx===undefined?(hidden?600:c.position[0]*scale+x):cx;
  const ny=cy===undefined?(hidden?295:c.position[1]*scale+y):cy;
  const ratio=nextScale/scale;
