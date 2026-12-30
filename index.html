@@ -26,7 +26,7 @@ layout: null
     .cn { font:normal .53em/1 "Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; letter-spacing:.06em; margin-left:.36em; white-space:nowrap; vertical-align:.1em }
     .intro p { margin-top:.9rem; text-wrap:pretty }
     .intro .research { grid-column:1/-1; margin-top:1.05rem }
-    .contact { grid-column:1/-1; margin-top:.95rem; font-size:1.06rem; overflow-wrap:anywhere }
+    .contact { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.2rem 1.4rem; margin-top:.95rem; font-size:.975rem; overflow-wrap:anywhere }
     section { margin-top:2.1rem; scroll-margin-top:2rem }
     h2 { display:flex; align-items:center; gap:1rem; margin-bottom:.95rem; font-size:1.73rem; letter-spacing:-.025em; line-height:1.22; font-weight:normal }
     h2:after { content:""; height:1px; background:var(--rule); flex:1; margin-top:.2em }
@@ -57,7 +57,7 @@ layout: null
       .intro { grid-template-columns:1fr 6.3rem; gap:0 1.1rem }
       .photo { grid-area:1/2/2/3; margin-top:0 }
       .intro p { grid-column:1/-1; margin-top:.88rem }
-      .contact { margin-top:.9rem; font-size:1rem }
+      .contact { margin-top:.9rem; font-size:.9375rem }
       h1 { font-size:clamp(2.15rem,7vw,2.9rem) }
       h2 { font-size:1.6rem; gap:.8rem }
       h3 { font-size:1.145rem }
@@ -90,7 +90,10 @@ layout: null
     <img class="photo" src="song-wang.jpg" width="1254" height="1254" alt="Song Wang">
     <p>I am a PhD student in mathematics at The Chinese University of Hong Kong, advised by <a href="https://www.math.cuhk.edu.hk/~wei/">Juncheng Wei</a> and <a href="https://sites.google.com/view/martinli/home">Martin Man-chun Li</a>. I received my master’s degree from Peking University under the supervision of <a href="https://tian.bicmr.pku.edu.cn/">Gang Tian</a> and my bachelor’s degree from Hunan University, where my advisor was <a href="https://grzy.hnu.edu.cn/site/index/liyan4">Yan Li</a>.</p>
     <p class="research">My current research focuses on minimal surfaces, the Allen–Cahn equation, and their geometric and analytic connections. I am also interested in problems in higher codimension, min–max theory, and geometric flows.</p>
-    <div class="contact"><a href="mailto:songw@link.cuhk.edu.hk">songw@link.cuhk.edu.hk</a></div>
+    <div class="contact">
+      <a href="mailto:songw@link.cuhk.edu.hk">songw@link.cuhk.edu.hk</a>
+      <a href="mailto:swang@math.cuhk.edu.hk">swang@math.cuhk.edu.hk</a>
+    </div>
   </header>
   <main>
     <section class="papers" id="preprints">
