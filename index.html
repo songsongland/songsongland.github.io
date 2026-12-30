@@ -42,14 +42,11 @@ layout: null
     .note { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:baseline }
     .note+.note { margin-top:.8rem }
     .note h3 { overflow-wrap:anywhere }
-    .epigraph { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; align-items:center; margin-top:3rem; text-align:center; color:#596776; font-size:.925rem; line-height:1.6; break-inside:avoid; text-wrap:balance }
-    .epigraph p { grid-column:2 }
+    .epigraph { margin-top:3rem; text-align:center; color:#596776; font-size:.925rem; line-height:1.6; break-inside:avoid; text-wrap:balance }
     .epigraph q { font-style:italic; quotes:"“" "”" "‘" "’" }
     .epigraph .credit { display:block; margin-top:.18rem; font-size:.95em }
-    .portal { grid-column:3; display:grid; place-items:center; width:44px; height:44px; border-radius:50%; opacity:.84 }
-    .portal:hover,.portal:focus-visible { opacity:1 }
-    .portal img { width:2rem; height:2rem; border-radius:50%; object-fit:cover }
-    @media print { .epigraph { display:block } .portal { display:none } }
+    .epigraph .fork { display:inline-block; white-space:nowrap; color:inherit; text-decoration:none }
+    .epigraph .fork:is(:hover,:focus-visible) { color:var(--blue); text-decoration:none }
     @media (max-width:28rem) {
       .epigraph { margin-top:2.4rem }
     }
@@ -158,11 +155,10 @@ layout: null
       {% endfor %}
     </section>
   </main>
-  <footer class="epigraph">
-    <p><q>I leave to the various futures (not to all) my garden of forking paths.</q>
+  <footer id="paths" class="epigraph">
+    <p><q>I leave to the various futures <a class="fork" href="elsewhere.html">(not to all)</a> my garden of forking paths.</q>
       <span class="credit" title="The Garden of Forking Paths · Translated by Donald A. Yates">— Jorge Luis Borges</span>
     </p>
-    <a class="portal" href="elsewhere.html" title="Elsewhere" aria-label="Elsewhere — travels, food and films"><img src="pg.jpg" alt="" width="32" height="32"></a>
   </footer>
 </body>
 </html>
